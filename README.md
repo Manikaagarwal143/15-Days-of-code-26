@@ -561,4 +561,13 @@ add one to a number represented by a LL
 https://leetcode.com/submissions/detail/2060852366/
 
 
->>>>>>> 3862cad99ed8f62353f3df294144ec955ce06f06
+<h1>  3rd part </h1>
+<hr>
+
+Revised js (from chai aur code)
+<br>
+
+created game : guess the number (chai or code)
+
+<hr>
+

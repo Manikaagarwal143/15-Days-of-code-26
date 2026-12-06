@@ -1,10 +1,4 @@
-<<<<<<< HEAD
-<h1> 3RD PART </h1>
----
-REVISED JS (from chai aur code) 
-<BR>
-CREATED GAME " GUESS THE NUMBER 
-=======
+
 **DAY 1**: learned about the basics of git and git hub 
    <br>
    SOLVED PROBLEM 

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> remove on click </title>
+<style>
+    body{
+background-color : black
+    }
+</style>
+
+
+</head>
+<body>
+    
+<div>
+    <ul id = "images"> 
+        <li> <img  height="200" width="200" src= "https://thumbs.dreamstime.com/b/beautiful-rain-forest-ang-ka-nature-trail-doi-inthanon-national-park-thailand-36703721.jpg" alt="Image 1"  id = "img1"> </li>
+        <li> <img height="200" width="200" src="https://images.pexels.com/photos/10615067/pexels-photo-10615067.jpeg" alt="Image 2" id = "img2"> </li>
+        <li> <img height="200" width="200" src="https://static.vecteezy.com/system/resources/thumbnails/083/933/835/small/beautiful-and-inspiring-picture-detailing-a-bright-hot-air-balloon-over-river-pure-cozy-perfect-for-creatives-moods-stock-image-free-photo.jpeg" alt="Image 3" id = "img3"> </li>
+        <li style="color: white;"> <a href = "https://www.google.com" style="color: white;">  google </a></li>
+    </ul>
+</div>
+<script>
+document.querySelector("#images").addEventListener("click" , function(e){
+console.log(e.target.parentNode)
+console.log(e.target.tagName)
+
+if(e.target.tagName === "IMG"){
+
+let removeit = e.target.parentNode
+removeit.remove()}
+
+} , false)
+
+</script>
+
+</body>
+</html>

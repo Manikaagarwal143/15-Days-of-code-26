@@ -564,10 +564,20 @@ https://leetcode.com/submissions/detail/2060852366/
 <h1>  3rd part </h1>
 <hr>
 
+<H2> DAY1 </H2>
+<HR>
+
 Revised js (from chai aur code)
 <br>
 
 created game : guess the number (chai or code)
-
 <hr>
 
+<H2> DAY2 </H2>
+
+EVENTS IN JAVASCRIPT (chai aur code)
+project ---- erase on click \
+
+<h3> code chef contest </h3>
+
+https://www.codechef.com/DSAMONDAY032?order=desc&sortBy=successful_submissions

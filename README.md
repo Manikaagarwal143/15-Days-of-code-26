@@ -575,3 +575,13 @@ project ---- erase on click \
 <h3> code chef contest </h3>
 
 https://www.codechef.com/DSAMONDAY032?order=desc&sortBy=successful_submissions
+
+
+<hr>
+
+<h2> DAY 3 </H2>
+<br> 
+created -- timer , random Background color  
+<br>
+watched async code and setTimeout and setinterval (chai aur code)
+<br>

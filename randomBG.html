@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <h1> changing the background color as start is presses</h1>
+    <button id = "start"> start </button>
+    <button id = "stop"> stop </button>
+</body>
+<script>
+
+const random_color = function(){
+const hex = "0123456789ABCDEF";
+let color = "#";
+for(let i=0;i<6;i++){
+
+    color+= hex[Math.floor(Math.random()*16)];
+}
+return color;
+}
+
+let a = null;
+document.getElementById("start").addEventListener("click"  , function(){
+    if(a==null){
+a = setInterval(function(){
+    document.body.style.backgroundColor = random_color();
+},1000)}
+})
+
+document.getElementById("stop").addEventListener("click" , function(){
+    clearInterval(a);
+a=null;
+
+})
+</script>
+
+</html>
+ //if i press start  multiple times then it will create multiple intervals and the background color will change very fast. so we need to stop the previous interval before starting a new one.
+// hence to prevent this we can use a boolean variable to check if the interval is already running or not. if it is running then we will not start a new interval.

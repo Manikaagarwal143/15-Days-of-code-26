@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>time out</title>
+</head>
+<body>
+   <h1> javascript time interval</h1>
+   <button id = "start" > start </button>
+   <button id = "stop" > stop </button>
+</body>
+
+<script>
+
+
+const saydate = function(){
+    console.log("hello manika " , Date.now());
+}
+let interval;
+document.getElementById("start").addEventListener("click", function(){
+    interval = setInterval(saydate, 2000);
+});
+
+const clear = function(){
+    console.log("interval cleared")
+      clearInterval(interval);
+}
+document.getElementById("stop").addEventListener("click" ,clear )
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</html>

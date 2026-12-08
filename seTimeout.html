@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>time out</title>
+</head>
+<body>
+   <h1> javascript time out</h1>
+   <button id = "stop" > stop </button> 
+</body>
+
+<script>
+
+const hello =  function (){
+    console.log("hello")
+    document.querySelector("h1").innerHTML = "sorry timeooout"
+}
+
+
+const changetext = function(){
+    document.querySelector("h1").innerHTML = "hello manika"
+}
+
+const id = setTimeout(changetext, 5000);
+
+document.getElementById("stop").addEventListener("click" , hello)
+
+
+    document.getElementById("stop").addEventListener("click" , function(){
+        clearTimeout(id);
+console.log("timeout cleared")
+    })
+</script>
+</html>

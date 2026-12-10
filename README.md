@@ -585,3 +585,9 @@ created -- timer , random Background color
 <br>
 watched async code and setTimeout and setinterval (chai aur code)
 <br>
+<hr>
+
+<h2> DAY 4 </H2>
+<BR>
+watched api request V8 engine and promises in javascript and fetch api 
+<br>

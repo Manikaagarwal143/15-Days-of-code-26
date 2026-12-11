@@ -591,3 +591,11 @@ watched async code and setTimeout and setinterval (chai aur code)
 <BR>
 watched api request V8 engine and promises in javascript and fetch api 
 <br>
+
+<hr>
+<h2> DAY 5 </h2>
+
+watched oops and classes and revised previous done topics
+
+<br>
+codeforces contest : https://codeforces.com/contest/2295

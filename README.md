@@ -599,3 +599,8 @@ watched oops and classes and revised previous done topics
 
 <br>
 codeforces contest : https://codeforces.com/contest/2295
+
+<hr>
+<h2> DAY6 </h2>
+prototypes and call
+<hr>

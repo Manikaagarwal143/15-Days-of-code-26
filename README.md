@@ -604,3 +604,8 @@ codeforces contest : https://codeforces.com/contest/2295
 <h2> DAY6 </h2>
 prototypes and call
 <hr>
+
+<h2> DAY7 </h2>
+classes in js 
+<br>
+more about advanced objects 

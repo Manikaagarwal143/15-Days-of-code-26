@@ -609,3 +609,10 @@ prototypes and call
 classes in js 
 <br>
 more about advanced objects 
+<br>
+
+<h2> DAY8 </h2>
+codechef monday constest 
+https://www.codechef.com/DSAMONDAY033
+<br>
+could not do webd because of some personal reasons 

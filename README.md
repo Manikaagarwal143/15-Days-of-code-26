@@ -591,6 +591,9 @@ watched async code and setTimeout and setinterval (chai aur code)
 <BR>
 watched api request V8 engine and promises in javascript and fetch api 
 <br>
+<h3>codechef contest</h3>
+<br>
+https://www.codechef.com/START268D?order=desc&sortBy=successful_submissions
 
 <hr>
 <h2> DAY 5 </h2>
@@ -610,9 +613,20 @@ classes in js
 <br>
 more about advanced objects 
 <br>
+<H3> leetode contest</h3>
+<br>
+https://leetcode.com/contest/weekly-contest-532/
+
 
 <h2> DAY8 </h2>
-codechef monday constest 
+<h3>codechef monday constest</h3> 
 https://www.codechef.com/DSAMONDAY033
 <br>
 could not do webd because of some personal reasons 
+
+<h2> DAY 9 </h2>
+<br>
+
+watched react basics and created project using react (chai aur code)
+
+given codeforces contest --- could not solve any problem 

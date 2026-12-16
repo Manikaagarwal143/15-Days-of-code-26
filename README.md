@@ -630,3 +630,12 @@ could not do webd because of some personal reasons
 watched react basics and created project using react (chai aur code)
 
 given codeforces contest --- could not solve any problem 
+
+<h2> DAY10 </h2>
+
+watched custom react  , hooks , virtual dom  (chai aur code)
+<br>
+<h3> codechef contest</h3>
+https://www.codechef.com/START269D?order=desc&sortBy=successful_submissions 
+<br>
+solved 3 tried 4 but could not do it 

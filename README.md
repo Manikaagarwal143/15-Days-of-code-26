@@ -645,3 +645,9 @@ solved 3 tried 4 but could not do it
 <h2> DAY11 </h2>
 
 tailwand css props (chai aur code)
+<br>
+
+<h2> DAY12</h2>
+created : background changer 
+<br>
+watched vedio for password generator 

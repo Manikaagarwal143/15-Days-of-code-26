@@ -651,3 +651,15 @@ tailwand css props (chai aur code)
 created : background changer 
 <br>
 watched vedio for password generator 
+
+<hr>
+
+<h2>DAY13</h2>
+created project -- generate password (chai aur code)
+<br>
+<h3>leetcode biweekly contest</h3>
+
+[problem2] (https://leetcode.com/contest/biweekly-contest-198/problems/count-subarrays-with-exactly-two-equal-endpoints/)
+<br>
+
+[problem1] (https://leetcode.com/contest/biweekly-contest-198/problems/sum-of-subarray-extremum-ratios-i/)
